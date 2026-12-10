@@ -1,20 +1,20 @@
-# RSVP-UNIX
+# RSVP-TUI
 a TUI rsvp reader
 
 run on freebsd
 
 # install on freebsd
 ```sh
-git clone https://github.com/ferre455/RSVP-UNIX/
-cd RSVP-UNIX
+git clone https://github.com/ferre455/RSVP-TUI/
+cd RSVP-TUI
 cc -O2 -Wall -o rsvp rsvp.c -lncursesw
 mkdir -p ~/bin && install -m 755 rsvp ~/bin/rsvp
 
 ```
 # on linux
 ```sh
-git clone https://github.com/ferre455/RSVP-UNIX/
-cd RSVP-UNIX
+git clone https://github.com/ferre455/RSVP-TUI/
+cd RSVP-TUI
 gcc -O2 -Wall -o rsvp rsvp.c $(pkg-config --cflags --libs ncursesw)
 mkdir -p ~/.local/bin && install -m 755 rsvp ~/.local/bin/rsvp
 
